@@ -1,4 +1,7 @@
-"""One-line SOL call for tomorrow, written to /output/entry.txt."""
+"""One-line SOL call for tomorrow, written to /output/entry.txt.
+
+Revised after running the entry once: keep the call, tighten the gate.
+"""
 
 import os
 
